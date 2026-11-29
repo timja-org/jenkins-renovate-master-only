@@ -432,7 +432,7 @@ THE SOFTWARE.
                   <!-- detached after 2.112 -->
                   <groupId>org.jenkins-ci.plugins</groupId>
                   <artifactId>jdk-tool</artifactId>
-                  <version>73.vddf737284550</version>
+                  <version>105.v6cc391d48d4c</version>
                   <type>hpi</type>
                 </artifactItem>
                 <artifactItem>
